@@ -1,6 +1,6 @@
 {
-  "version": "v1.0",
+  "version": "v1.1",
   "title": "更新内容",
-  "content": "> **FuFuLauncher-ReBuild-Version 1.0**\n1.复活7.3版本主插件\n2.解锁服务器端限制\n3.删除不必要功能",
+  "content": "> **FuFuLauncher-ReBuild-Version 1.1**\n1.新增游戏内窗口(Home键开启或关闭，点击空白处亦可)\n1).集成主插件所有功能\n2).新增内置网易云音乐,可登录选择自己歌单,也可离线收藏音乐",
   "url": "",
 }
